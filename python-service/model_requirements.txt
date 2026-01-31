@@ -1,0 +1,31 @@
+# 语音识别模型库
+openai>=1.0.0
+openai-whisper
+faster-whisper
+assemblyai
+
+# 图像和视频分析模型库
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+diffusers>=0.20.0
+clip @ git+https://github.com/openai/CLIP.git
+
+# 计算机视觉库
+opencv-python>=4.8.0
+pillow>=10.0.0
+scenedetect[opencv]>=0.6.0
+
+# 语音合成库
+elevenlabs
+
+# 多模态AI模型库
+google-generativeai  # For Gemini
+dashscope  # For Qwen/通义万相
+
+# 其他依赖
+numpy>=1.24.0
+moviepy>=1.0.3
+python-dotenv>=1.0.0
+requests>=2.31.0
+tqdm>=4.66.0

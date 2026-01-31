@@ -1,0 +1,18 @@
+{
+  "huggingFace": {
+    "status": "skipped",
+    "reason": "No API key"
+  },
+  "openRouter": {
+    "status": "skipped",
+    "reason": "No API key"
+  },
+  "browserBased": {
+    "status": "concept",
+    "note": "Implementation would use @xenova/transformers in frontend"
+  },
+  "ollama": {
+    "status": "warning",
+    "message": "No models available"
+  }
+}
